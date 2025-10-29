@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Axis Friday Cookie</string>
+
+    <!-- SplashScreen -->
+    <string name="welcome">Welcome!</string>
+    <string name="next">Next</string>
+
+    <!-- IntroScreen -->
+    <string name="intro_title">About the App</string>
+    <string name="intro_description_1">This app shows the Fredagskaka (Friday cookie) for each week.</string>
+    <string name="intro_description_2">Browse by year and week, and discover which cookie was featured!</string>
+
+    <!-- EnjoyScreen -->
+    <string name="enjoy_title">Enjoy!</string>
+    <string name="enjoy_description">We hope you enjoy exploring this week\'s cookies!</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- YearListScreen -->
+    <string name="title_pick_year">Pick Your Year of Cookies</string>
+    <string name="dialog_exit_title">Exit the app?</string>
+    <string name="dialog_exit_message">Press Yes to close the app, or No to stay.</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <!-- WeekListScreen -->
+    <string name="title_select_week">Select a Week</string>
+    <string name="week_label">Week %1$d</string>
+    <string name="cookie_name_placeholder">Loading...</string>
+
+    <!-- KakaScreen -->
+    <string name="cookie_of_week">Fredagskaka of the Week</string>
+    <string name="year_week_format">Year %1$d, Week %2$d</string>
+
+    <!-- Misc -->
+    <string name="loading">Loading...</string>
+    <string name="back_button">Back</string>
+</resources>
