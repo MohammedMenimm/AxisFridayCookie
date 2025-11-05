@@ -6,10 +6,12 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.axisfridaycookie.model.Kaka
 import com.example.axisfridaycookie.repository.KakaRepository
+import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.launch
+import javax.inject.Inject
 
-class KakaViewModel(private val repository: KakaRepository) : ViewModel() {
-
+@HiltViewModel
+class KakaViewModel @Inject constructor(private val repository: KakaRepository) : ViewModel() {
     private val _allYears = MutableLiveData<List<Int>>()
     val allYears: LiveData<List<Int>> get() = _allYears
 
